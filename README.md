@@ -1,7 +1,8 @@
 ## El evento histórico de hoy
-El 28 de noviembre de 1966, la NASA lanza el satélite ATS-1, que incluía el primer software experimental de estabilización de actitud ejecutado en una computadora a bordo (el ordenador SEC).
+El 29 de noviembre de 1972, Atari lanza *Pong*, el primer videojuego arcade comercialmente exitoso, marcando el nacimiento de la industria moderna del videojuego.
+Su creador, Allan Alcorn, lo desarrolló inicialmente como un ejercicio de entrenamiento bajo la dirección de Nolan Bushnell.
 
 ## El temazo de hoy
-#### [The Beatles - Free as a Bird](https://www.youtube.com/watch?v=ODIvONHPqpk)
-Fue el primer tema 'nuevo' del grupo en 25 años, construido a partir de un demo casero de John Lennon de 1977 y completado por los tres miembros restantes en 1995. Su lanzamiento marcó el inicio del ambicioso proyecto multimedia 'The Beatles Anthology'.
+#### [Band Aid - Do They Know It's Christmas?](https://www.youtube.com/watch?v=RH-xd5bPKTA)
+Grabada el 25 de noviembre de 1984 y publicada apenas cuatro días después, reunió a las mayores estrellas británicas e irlandesas para combatir la hambruna en Etiopía. Se convirtió en el sencillo más vendido en la historia del Reino Unido hasta 1997 y definió el sonido solidario de la década.
 
