@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 1 de diciembre de 1959 se firma el tratado Antártico, cuyo éxito logístico y científico impulsó el desarrollo de los primeros sistemas de intercambio de datos meteorológicos en red, precursores de las comunicaciones digitales globales.
-Ese mismo día en 2001, Microsoft libera la versión final de Windows XP Professional x64 Edition, el primer sistema operativo de consumo de 64 bits de la compañía.
+El 2 de diciembre de 1995, la NASA lanza el Observatorio Solar y Heliosférico (SOHO), cuyo software de control en tierra y a bordo ha permitido una operación continua de casi 30 años, convirtiéndose en una de las misiones de software embebido y gestión de datos científicos más longevas y exitosas de la historia.  
+Ese mismo día en 1970, la EPA (Agencia de Protección Ambiental de EE. UU.) comienza operaciones, impulsando poco después el desarrollo de los primeros modelos computacionales a gran escala para simulación de calidad del aire y dispersión de contaminantes, sentando bases del software medioambiental moderno.
 
 ## El temazo de hoy
-#### [Mylène Farmer - Sans contrefaçon](https://www.youtube.com/watch?v=61McmKvh9PM)
-Lanzado el 1 de diciembre de 1987, este himno del synth-pop francés aborda la identidad de género y la androginia con una letra provocadora y una melodía inolvidable. Consolidó a Mylène Farmer como una superestrella en Europa y sigue siendo su sencillo más emblemático y versionado.
+#### [Spice Girls - 2 Become 1](https://www.youtube.com/watch?v=FA5jsa1lR9c)
+Fue el tercer single del grupo y se convirtió en su tercer número uno consecutivo en Reino Unido el 2 de diciembre de 1996. Esta balada pop con toques de guitarra española destaca por su mensaje sobre el amor seguro y la intimidad responsable.
 
