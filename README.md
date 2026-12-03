@@ -1,8 +1,7 @@
 ## El evento histórico de hoy
-El 2 de diciembre de 1995, la NASA lanza el Observatorio Solar y Heliosférico (SOHO), cuyo software de control en tierra y a bordo ha permitido una operación continua de casi 30 años, convirtiéndose en una de las misiones de software embebido y gestión de datos científicos más longevas y exitosas de la historia.  
-Ese mismo día en 1970, la EPA (Agencia de Protección Ambiental de EE. UU.) comienza operaciones, impulsando poco después el desarrollo de los primeros modelos computacionales a gran escala para simulación de calidad del aire y dispersión de contaminantes, sentando bases del software medioambiental moderno.
+El 3 de diciembre de 1992, Neil Papworth envió el primer mensaje de texto (SMS) de la historia, "Merry Christmas", desde una computadora a un teléfono móvil Vodafone.
 
 ## El temazo de hoy
-#### [Spice Girls - 2 Become 1](https://www.youtube.com/watch?v=FA5jsa1lR9c)
-Fue el tercer single del grupo y se convirtió en su tercer número uno consecutivo en Reino Unido el 2 de diciembre de 1996. Esta balada pop con toques de guitarra española destaca por su mensaje sobre el amor seguro y la intimidad responsable.
+#### [The Beatles - Free as a Bird](https://www.youtube.com/watch?v=ODIvONHPqpk)
+Fue el primer tema 'nuevo' de la banda en 25 años, construido a partir de una maqueta casera de John Lennon de 1977 y completada por los tres miembros restantes en 1995. Su publicación como single el 3 de diciembre de ese año anticipó el monumental proyecto documental 'The Beatles Anthology'.
 
