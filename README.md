@@ -1,7 +1,8 @@
 ## El evento histórico de hoy
-El 3 de diciembre de 1992, Neil Papworth envió el primer mensaje de texto (SMS) de la historia, "Merry Christmas", desde una computadora a un teléfono móvil Vodafone.
+El 4 de diciembre de 1995, Sun Microsystems lanzó oficialmente Java 1.0, popularizando el paradigma "escribe una vez, ejecútala en cualquier lugar".  
+Este lanzamiento marcó el inicio de la adopción masiva de máquinas virtuales y applets en la web temprana.
 
 ## El temazo de hoy
-#### [The Beatles - Free as a Bird](https://www.youtube.com/watch?v=ODIvONHPqpk)
-Fue el primer tema 'nuevo' de la banda en 25 años, construido a partir de una maqueta casera de John Lennon de 1977 y completada por los tres miembros restantes en 1995. Su publicación como single el 3 de diciembre de ese año anticipó el monumental proyecto documental 'The Beatles Anthology'.
+#### [Roxy Music - Avalon](https://www.youtube.com/watch?v=bpA_5a0miWk)
+Es el tema que da título a su último álbum de estudio, publicado como single el 4 de diciembre de 1982, y se convirtió en su mayor éxito en Estados Unidos. Su atmósfera sofisticada y melancólica, impulsada por el bajo de John Porter y la voz de Bryan Ferry, define la elegancia del 'art pop' de los 80.
 
