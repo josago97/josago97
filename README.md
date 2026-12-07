@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 6 de diciembre de 1994, la Organización Europea para la Investigación Nuclear (CERN) transfiere los derechos de la World Wide Web al consorcio W3C, formalizando la gobernanza abierta de la web.  
-Ese mismo día, Netscape Communications lanza la versión 1.0 de su navegador Netscape Navigator, popularizando definitivamente el acceso gráfico a Internet.
+El 7 de diciembre de 1995, la sonda Galileo llega a Júpiter ejecutando software crítico reprogramado remotamente tras el fallo de su antena principal.  
+Fue la primera gran actualización de firmware "over-the-air" en una misión interplanetaria profunda.
 
 ## El temazo de hoy
-#### [Eminem - Stan](https://www.youtube.com/watch?v=gOMhN-hfMtY)
-Este icónico tema narra la historia obsesiva de un fan que escribe cartas a su ídolo con consecuencias trágicas, sampleando el estribillo de "Thank You" de Dido. Su lanzamiento en single el 6 de diciembre de 2000 en Europa consolidó a Eminem como un narrador maestro del hip-hop y popularizó el término "stan" en la cultura global.
+#### [Band Aid - Do They Know It's Christmas?](https://www.youtube.com/watch?v=RH-xd5bPKTA)
+Este himno benéfico reunió a las mayores estrellas británicas e irlandesas de 1984 para combatir la hambruna en Etiopía, convirtiéndose en el single más vendido en la historia del Reino Unido hasta 1997. Su lanzamiento en EE. UU. el 7 de diciembre de 1984 consolidó su estatus como clásico navideño indispensable y símbolo de solidaridad global.
 
