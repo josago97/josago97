@@ -1,7 +1,8 @@
 ## El evento histórico de hoy
-El 8 de diciembre de 1993, el programador Marc Andreessen lanzó la versión 1.0 de **Mosaic**, el primer navegador web popular con interfaz gráfica que popularizó la World Wide Web.
+El 9 de diciembre de 1906 nació Grace Hopper, pionera de la programación que desarrolló el primer compilador y popularizó el término "bug" tras encontrar una polilla en el Harvard Mark II.
+Su trabajo sentó las bases para COBOL y la programación independiente de la máquina.
 
 ## El temazo de hoy
-#### [Oasis - Wonderwall](https://www.youtube.com/watch?v=6hzrDeceEKc)
-Lanzado el 8 de diciembre de 1995, se convirtió en el himno definitivo del britpop y la canción más icónica de la banda de Manchester. Su melodía acústica y la enigmática letra de Noel Gallagher la han mantenido como un clásico atemporal en radios y listas de reproducción globales.
+#### [George Michael - Faith](https://www.youtube.com/watch?v=6Cs3Pvmmv0E)
+Fue el single principal de su álbum debut en solitario y se convirtió en un himno instantáneo del pop-rock de los 80 gracias a su inconfundible riff de guitarra y ritmo 'bo diddley'. La canción dominó las listas de Billboard durante cuatro semanas y consolidó a Michael como una superestrella global independiente de Wham!
 
