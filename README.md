@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 11 de diciembre de 1997, el W3C publicó la recomendación oficial de HTML 4.0, estableciendo el estándar que introdujo hojas de estilo (CSS), scripts y marcos (frames) como partes fundamentales de la web moderna.  
-Esta versión marcó la transición de una web puramente estructural a una plataforma de aplicaciones interactivas y presentacionales.
+El 12 de diciembre de 1980, Apple Computer salió a bolsa (IPO) generando más millonarios instantáneos que cualquier otra empresa en la historia hasta esa fecha y financiando el desarrollo del Macintosh.  
+Ese mismo día en 2015, se lanzó la versión 1.0 de Kotlin, el lenguaje que luego Google adoptaría como oficial para el desarrollo de Android.
 
 ## El temazo de hoy
-#### [Roxette - Joyride](https://www.youtube.com/watch?v=xCorJG9mubk)
-Fue el primer sencillo del álbum homónimo y se convirtió en su cuarto número uno en EE. UU., destacando por su energía rockera y su icónico silbido inicial. La canción consolidó al dúo sueco como estrellas globales a principios de los 90.
+#### [The Beatles - Free as a Bird](https://www.youtube.com/watch?v=ODIvONHPqpk)
+Fue el primer tema 'nuevo' de la banda en 25 años, construido a partir de una maqueta casera de John Lennon de 1977 y completada por los tres miembros restantes en 1995. Su lanzamiento el 12 de diciembre de ese año marcó el inicio del proyecto 'Anthology' y se convirtió en un éxito mundial inmediato.
 
