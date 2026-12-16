@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 15 de diciembre de 1974 se publicó la primera versión del lenguaje SQL (entonces llamado SEQUEL) por investigadores de IBM en San José.
-Este hito sentó las bases estándar para la gestión de bases de datos relacionales utilizadas hasta hoy.
+El 16 de diciembre de 1901, Margaret Hamilton, directora de la división de ingeniería de software del MIT que desarrolló el software de navegación para el Apolo 11, nació en Paoli, Indiana.  
+Su equipo acuñó el término "ingeniería de software" y su arquitectura de prioridad asíncrona salvó el alunizaje del Apolo 11 al gestionar una sobrecarga de datos.
 
 ## El temazo de hoy
 #### [George Michael - Faith](https://www.youtube.com/watch?v=6Cs3Pvmmv0E)
-Fue el primer sencillo de su álbum debut en solitario y se convirtió en un himbo instantáneo del pop-rock con su inconfundible riff de guitarra y ritmo bo diddley. La canción encabezó las listas de todo el mundo y definió la transición de Michael de ídolo adolescente a superestrella adulta.
+Fue el primer sencillo del álbum homónimo y se convirtió en un himno pop-rock con un inconfundible riff de guitarra y ritmo 'Bo Diddley'. Alcanzó el número uno en EE. UU. y definió la transición de Michael a superestrella solista global.
 
