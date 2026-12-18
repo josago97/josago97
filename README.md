@@ -1,7 +1,8 @@
 ## El evento histórico de hoy
-El 17 de diciembre de 1996, Netscape Communications lanzó JavaScript 1.1 como parte de Netscape Navigator 3.0, consolidando el lenguaje como estándar para la web dinámica.
+El 18 de diciembre de 1987, Larry Wall lanzó la versión 1.0 de Perl en el newsgroup Usenet comp.sources.misc.
+Este lenguaje de scripting revolucionó la administración de sistemas y el procesamiento de texto en la early web.
 
 ## El temazo de hoy
-#### [Mariah Carey - All I Want for Christmas Is You](https://www.youtube.com/watch?v=aAkMkVFwAoo)
-Publicada el 17 de diciembre de 1994, se ha convertido en el villancico moderno por excelencia y en la canción navideña más exitosa de la historia. Su pegadizo ritmo y la inconfundible voz de Carey la han llevado a encabezar las listas globales cada diciembre durante décadas.
+#### [Whitney Houston - I Will Always Love You](https://www.youtube.com/watch?v=3JWTaaS7LdU)
+Lanzada como single comercial el 18 de diciembre de 1992 en Reino Unido, esta versión para 'El guardaespaldas' se convirtió en el sencillo más vendido de la historia por una artista femenina. La potencia vocal de Houston y su emotiva interpretación la transformaron en un himno universal del desamor y la despedida.
 
