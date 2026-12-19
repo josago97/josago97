@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 18 de diciembre de 1987, Larry Wall lanzó la versión 1.0 de Perl en el newsgroup Usenet comp.sources.misc.
-Este lenguaje de scripting revolucionó la administración de sistemas y el procesamiento de texto en la early web.
+El 19 de diciembre de 1972, se lanzó la última misión tripulada a la Luna, el Apolo 17, cuyo ordenador de guiada (AGC) ejecutaba un software pionero en gestión de prioridades y multitarea en tiempo real.
+Margaret Hamilton, directora del desarrollo de dicho software, acuñó el término "ingeniería de software" durante este proyecto.
 
 ## El temazo de hoy
-#### [Whitney Houston - I Will Always Love You](https://www.youtube.com/watch?v=3JWTaaS7LdU)
-Lanzada como single comercial el 18 de diciembre de 1992 en Reino Unido, esta versión para 'El guardaespaldas' se convirtió en el sencillo más vendido de la historia por una artista femenina. La potencia vocal de Houston y su emotiva interpretación la transformaron en un himno universal del desamor y la despedida.
+#### [Madonna - You'll See](https://www.youtube.com/watch?v=zyFzpBAZICc)
+Esta poderosa balada producida por David Foster marcó el primer sencillo de 'Something to Remember', mostrando una faceta vocal madura y desgarradora. La canción habla de la dignidad y la fortaleza tras una ruptura, convirtiéndose en un himno de superación personal instantáneo.
 
