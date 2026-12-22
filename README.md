@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 19 de diciembre de 1972, se lanzó la última misión tripulada a la Luna, el Apolo 17, cuyo ordenador de guiada (AGC) ejecutaba un software pionero en gestión de prioridades y multitarea en tiempo real.
-Margaret Hamilton, directora del desarrollo de dicho software, acuñó el término "ingeniería de software" durante este proyecto.
+El 22 de diciembre de 1938, la co-inventora del compilador y pionera de COBOL, Grace Hopper, se graduó con un doctorado en matemáticas por la Universidad de Yale.  
+Este logro académico sentó las bases para su posterior trabajo revolucionario en la programación de computadoras y la estandarización de lenguajes.
 
 ## El temazo de hoy
-#### [Madonna - You'll See](https://www.youtube.com/watch?v=zyFzpBAZICc)
-Esta poderosa balada producida por David Foster marcó el primer sencillo de 'Something to Remember', mostrando una faceta vocal madura y desgarradora. La canción habla de la dignidad y la fortaleza tras una ruptura, convirtiéndose en un himno de superación personal instantáneo.
+#### [Alexandra Burke - Hallelujah](https://www.youtube.com/watch?v=f051fdcmxv0)
+Versión ganadora de 'The X Factor' UK en 2008, lanzada físicamente el 22 de diciembre, que se convirtió en el single navideño número uno más rápido del siglo. Su potente interpretación vocal transformó el clásico de Leonard Cohen en un fenómeno de ventas masivo y un moderno himno festivo.
 
