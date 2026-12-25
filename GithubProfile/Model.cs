@@ -21,7 +21,7 @@ internal class Model
         RetryPolicy = new ClientRetryPolicy(5)
     };
 
-    private ApiKeyCredential _credentials = new ApiKeyCredential(Constants.OpenRouterApiKey);
+    private ApiKeyCredential _credentials = new ApiKeyCredential(Constants.ApiKey);
 
     public async Task<string> SendMessageAsync(string message)
     {
