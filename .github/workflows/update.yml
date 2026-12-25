@@ -38,7 +38,7 @@ jobs:
           max_attempts: 3
           command: dotnet run --configuration Release --project $PROJECT_NAME/$PROJECT_NAME.csproj
         env:
-          OPEN_ROUTER_API_KEY: ${{ secrets.OPEN_ROUTER_API_KEY }}
+          API_KEY: ${{ secrets.API_KEY }}
 
       - name: Configure Git for commit
         run: |
