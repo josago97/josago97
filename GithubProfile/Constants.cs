@@ -6,7 +6,7 @@ public static class Constants
 
     static Constants()
     {
-        OpenRouterApiKey = Environment.GetEnvironmentVariable("OPEN_ROUTER_API_KEY")
-            ?? throw new InvalidOperationException("OPEN_ROUTER_API_KEY no está definida");
+        OpenRouterApiKey = Environment.GetEnvironmentVariable("API_KEY")
+            ?? throw new InvalidOperationException("API_KEY no está definida");
     }
 }
