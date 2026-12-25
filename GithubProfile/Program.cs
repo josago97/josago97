@@ -22,12 +22,8 @@ internal class Program
         string today = DateOnly.FromDateTime(DateTime.Now)
             .ToString("d 'de' MMMM", new CultureInfo("es-ES"));
 
-        Task<string> historicalEventTask = GetHistoricalEventAsync(today);
-        Task<Song> songTask = GetSongAsync(today);
-        await Task.WhenAll(historicalEventTask, songTask);
-
-        string historicalEvent = await historicalEventTask;
-        Song song = await songTask;
+        string historicalEvent = await GetHistoricalEventAsync(today);
+        Song song = await GetSongAsync(today);
 
         readme = readme.Replace(HISTORICAL_EVENT_KEY, historicalEvent);
         readme = await ReplaceSongAsync(readme, song);
@@ -40,6 +36,7 @@ internal class Program
         string request = $"""
         En dos líneas dime solamente un hecho histórico sobre la programación y el software que haya sucedido en un día como {today}.
         Dame solamente el hecho, sin saludos ni despedidas.
+        Redactado en modelo párrafo.
         """;
 
         string historicalEvent = await _model.SendMessageAsync(request);

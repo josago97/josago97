@@ -1,4 +1,5 @@
 using System.ClientModel;
+using System.ClientModel.Primitives;
 using OpenAI;
 using OpenAI.Chat;
 
@@ -6,8 +7,21 @@ namespace GithubProfile;
 
 internal class Model
 {
-    private const string BASE_URL = "https://openrouter.ai/api/v1/";
-    private static readonly string[] MODELS = ["nemotron-3-ultra-550b-a55b:free", "gemma-4-31b-it:free", "nvidia/nemotron-3-embed-1b:free"];
+    private const string BASE_URL = "https://api.groq.com/openai/v1";
+    private static readonly string[] MODELS = [
+        "openai/gpt-oss-120b",
+        "llama-3.3-70b-versatile",
+        "openai/gpt-oss-20b",
+        "llama-3.1-8b-instant"
+    ];
+    private static readonly OpenAIClientOptions CHAT_CLIENT_OPTIONS = new OpenAIClientOptions
+    {
+        Endpoint = new Uri(BASE_URL),
+        NetworkTimeout = TimeSpan.FromMinutes(10),
+        RetryPolicy = new ClientRetryPolicy(5)
+    };
+
+    private ApiKeyCredential _credentials = new ApiKeyCredential(Constants.OpenRouterApiKey);
 
     public async Task<string> SendMessageAsync(string message)
     {
@@ -17,14 +31,7 @@ internal class Model
 
         do
         {
-            ChatClient chatClient = new ChatClient(MODELS[modelIndex],
-                new ApiKeyCredential(Constants.OpenRouterApiKey),
-                new OpenAIClientOptions()
-                {
-                    Endpoint = new Uri(BASE_URL),
-                    NetworkTimeout = TimeSpan.FromMinutes(10)
-                }
-            );
+            ChatClient chatClient = new ChatClient(MODELS[modelIndex], _credentials, CHAT_CLIENT_OPTIONS);
 
             try
             {
@@ -34,6 +41,7 @@ internal class Model
             catch (Exception ex)
             {
                 lastException = ex;
+                modelIndex++;
             }
         } 
         while (string.IsNullOrWhiteSpace(responseText) && modelIndex < MODELS.Length);
