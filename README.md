@@ -1,9 +1,9 @@
 ## El evento histórico de hoy
-El 26 de diciembre de 1999, ECMA International aprobó la tercera edición de la norma ECMAScript (ECMA‑262), formalizando el lenguaje JavaScript tal como se usa en los navegadores web.  
-Esta estandarización permitió una mayor interoperabilidad y sentó las bases para futuras evoluciones del lenguaje, como ES5 y ES6.
+El 27 de diciembre de 1995 Netscape lanzó la primera versión de JavaScript (entonces llamado LiveScript) junto con el navegador Navigator 2.0, marcando el inicio del scripting del lado del cliente en la web.  
+
+Este evento sentó las bases para la interacción dinámica en páginas web y transformó el desarrollo front‑end tal como lo conocemos hoy.
 
 ## El temazo de hoy
-#### [Wet Wet Wet - Love Is All Around](https://www.youtube.com/watch?v=h3gEkwhdXUE)
-Tema emblemático de la película *Cuatro bodas y un funeral* que se convirtió en himno romántico de los 90.
-Alcanzó el número uno en el Reino Unido y permaneció en la cima durante quince semanas.
+#### [Lou Bega - Mambo No. 5 (A Little Bit of…)](https://www.youtube.com/watch?v=EK_LN3XEcnw)
+Un tema festivo que combina pop y swing, convirtiéndose en un éxito mundial en 1999. Su pegajoso estribillo y ritmo latino lo hicieron inolvidable en las pistas de baile.
 
