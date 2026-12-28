@@ -1,9 +1,8 @@
 ## El evento histórico de hoy
-El 27 de diciembre de 1995 Netscape lanzó la primera versión de JavaScript (entonces llamado LiveScript) junto con el navegador Navigator 2.0, marcando el inicio del scripting del lado del cliente en la web.  
-
-Este evento sentó las bases para la interacción dinámica en páginas web y transformó el desarrollo front‑end tal como lo conocemos hoy.
+El 28 de diciembre de 1975 se lanzó la versión 6 del sistema operativo Unix (V6 Unix), un hito que popularizó el código abierto entre los programadores.  
+Esta versión incluyó el compilador C y herramientas que sentaron las bases de muchos sistemas modernos.
 
 ## El temazo de hoy
-#### [Lou Bega - Mambo No. 5 (A Little Bit of…)](https://www.youtube.com/watch?v=EK_LN3XEcnw)
-Un tema festivo que combina pop y swing, convirtiéndose en un éxito mundial en 1999. Su pegajoso estribillo y ritmo latino lo hicieron inolvidable en las pistas de baile.
+#### [Ace of Base - The Sign](https://www.youtube.com/watch?v=iqu132vTl5Y)
+The Sign es un himno pop de los 90 que combina melodías pegajosas con letras de autoafirmación. Fue uno de los mayores éxitos de Ace of Base, liderando las listas internacionales tras su lanzamiento el 28 de diciembre de 1993.
 
