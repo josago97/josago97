@@ -1,8 +1,8 @@
 ## El evento histórico de hoy
-El 28 de diciembre de 1975 se lanzó la versión 6 del sistema operativo Unix (V6 Unix), un hito que popularizó el código abierto entre los programadores.  
-Esta versión incluyó el compilador C y herramientas que sentaron las bases de muchos sistemas modernos.
+El 29 de diciembre de 1968 el Comité de la ISO aprobó la primera norma internacional para el lenguaje de programación ALGOL 68, sentando bases para los lenguajes estructurados posteriores.  
+Este hito marcó un paso decisivo en la estandarización de la sintaxis y la semántica de los lenguajes de alto nivel.
 
 ## El temazo de hoy
-#### [Ace of Base - The Sign](https://www.youtube.com/watch?v=iqu132vTl5Y)
-The Sign es un himno pop de los 90 que combina melodías pegajosas con letras de autoafirmación. Fue uno de los mayores éxitos de Ace of Base, liderando las listas internacionales tras su lanzamiento el 28 de diciembre de 1993.
+#### [a‑ha - Take On Me](https://www.youtube.com/watch?v=djV11Xbc914)
+Un himno synth‑pop con un icónico video de animación rotoscópica que catapultó a la banda noruega a la fama mundial. Su pegajosa melodía y el falsete de Morten Harket siguen sonando en radios y playlists retro.
 
