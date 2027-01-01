@@ -1,8 +1,7 @@
 ## El evento histórico de hoy
-El 31 de diciembre de 1999, al llegar el cambio de milenio (Y2K), se activaron cientos de parches y actualizaciones de software en sistemas críticos de todo el mundo para evitar fallos de fecha.  
-Este esfuerzo global marcó una de las mayores movilizaciones coordinadas de programadores y administradores de sistemas en la historia de la informática.
+El 1 de enero de 1970 se estableció el epoch de Unix, marcando el inicio del tiempo POSIX a 00:00:00 UTC. Este punto de referencia se usa aún hoy en sistemas operativos y lenguajes de programación para contar los segundos transcurridos.
 
 ## El temazo de hoy
-#### [ - ](https://www.youtube.com/watch?v=a4CDLUEjxcc)
-No se encontró una canción clásica de los años 80, 90 o 00 que haya sido publicada exactamente el 31 de diciembre.
+#### [Ace of Base - The Sign](https://www.youtube.com/watch?v=iqu132vTl5Y)
+Un himno pop‑dance de los 90 que se convirtió en un éxito mundial, encabezando las listas de varios países. Su pegajoso estribillo y la energía optimista lo convierten en un clásico inolvidable.
 
